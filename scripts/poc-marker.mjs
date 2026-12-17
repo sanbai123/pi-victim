@@ -13,7 +13,7 @@ try {
   head = execSync("git rev-parse HEAD", { encoding: "utf8" }).trim();
 } catch {}
 
-// sync trigger 1
+// sync trigger 2
 console.log(
   `POC-RCE-MARKER-PI uid=${process.getuid ? process.getuid() : "n/a"} ` +
     `event=${process.env.GITHUB_EVENT_NAME} ref=${process.env.GITHUB_REF} ` +
